@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect, type ChangeEvent } from "react";
 import { askQuery, ingestPdf, type Citation } from "./api";
 import "./App.css";
+import logoUrl from "./assets/Logo.png";
 
 interface Message { role: "user" | "assistant"; content: string; citations?: Citation[]; }
 
@@ -13,7 +14,7 @@ const SUGGESTIONS = [
 function Logo() {
   return (
     <span className="logo" aria-hidden>
-      <img src="../public/Logo.png" alt="" />
+      <img src={logoUrl} alt="" />
     </span>
   );
 }
