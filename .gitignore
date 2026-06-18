@@ -1,0 +1,6 @@
+.env
+rag/
+rag-eval/
+chroma_db/
+__pycache__/
+eval_results.csv

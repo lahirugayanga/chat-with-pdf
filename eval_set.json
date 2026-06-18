@@ -1,0 +1,22 @@
+[
+  {"question": "What is the main benefit of composting?", "reference": "Composting is easy to do and yields a high-quality soil amendment that greatly benefits Florida's infertile native soils."},
+  {"question": "What is the minimum recommended size for a compost unit?", "reference": "The minimum size should be 3 feet by 3 feet by 3 feet."},
+  {"question": "How long does compost take to be ready for use?", "reference": "Two to twelve months, depending on how intensively the pile is managed."},
+  {"question": "What is the best soil pH range for vegetable gardens on sandy soil?", "reference": "Between pH 5.8 and 6.3."},
+  {"question": "At what soil pH range is no adjustment needed?", "reference": "If the soil pH is between 5.5 and 7.0, no adjustment needs to be made."},
+  {"question": "How much dolomitic limestone is needed to raise soil pH by one point?", "reference": "Two to three pounds of finely ground dolomitic limestone per 100 square feet."},
+  {"question": "How many hours of direct sunlight does a vegetable garden need daily?", "reference": "At least six hours of direct sunlight daily."},
+  {"question": "How far in advance should the plot be spaded or plowed?", "reference": "At least three weeks before planting."},
+  {"question": "At what rate should animal manure be applied?", "reference": "25 to 100 pounds per 100 square feet, worked into the soil 90 to 120 days before harvesting."},
+  {"question": "What common fertilizer grade is used, and what does the middle number represent?", "reference": "A grade such as 10-10-10; the middle number represents phosphorus."},
+  {"question": "Which cover crops are recommended for summer in Florida?", "reference": "Cowpea, velvet bean, soybean, sunflower, and sunn hemp."},
+  {"question": "Which cover crops are recommended for winter?", "reference": "Cereal rye (FL 401), crimson clover, and Austrian winter pea."},
+  {"question": "Which cover crops can suppress nematodes?", "reference": "Sunn hemp, sorghum, and rye."},
+  {"question": "When should soil solarization be done, and at what temperature?", "reference": "During the warmest six weeks of summer, maintaining temperatures above 130 degrees Fahrenheit."},
+  {"question": "How can plants be protected from cutworms?", "reference": "By placing a collar around the plant stems that extends a few inches above and at least an inch below the soil surface."},
+  {"question": "Which pesticides are especially harmful to bees?", "reference": "Malathion, carbaryl, and pyrethroids."},
+  {"question": "How should slugs be controlled, and which product is toxic to animals?", "reference": "Control slugs with products containing iron phosphate; metaldehyde is extremely toxic to animals."},
+  {"question": "After spraying broccoli with carbaryl, how long must you wait before harvest?", "reference": "Broccoli sprayed with carbaryl should not be harvested for two weeks."},
+  {"question": "Which irrigation methods are the most efficient?", "reference": "Drip irrigation and micro sprayers."},
+  {"question": "How can soil pH be lowered after over-liming?", "reference": "Apply granular sulfur at one pound per 100 square feet."}
+]
