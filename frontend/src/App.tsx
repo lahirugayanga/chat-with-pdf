@@ -89,8 +89,7 @@ export default function App() {
           <h1>InsightPDF</h1>
         </div>
         <p className="tagline">
-          Chat with any PDF. Upload a document and ask questions — answers are grounded
-          in its content, with cited sources.
+          Upload any PDF and start a conversation. Get answers grounded in your document's content, with source citations so you can verify every response.
         </p>
       </header>
 
